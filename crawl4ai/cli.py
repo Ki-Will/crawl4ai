@@ -1646,6 +1646,8 @@ def default(url: str, example: bool, browser_config: str, crawler_config: str, f
 
 def main():
     import sys
+import utils.transport
+import utils.session
     if len(sys.argv) < 2 or sys.argv[1] not in cli.commands:
         sys.argv.insert(1, "crawl")
     cli()
